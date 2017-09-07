@@ -1,6 +1,7 @@
 Copy from brazos to eos:
 
 on lpc:
+
     voms-proxy-init --voms cms
     bash
     gfal-copy -r  -t 18000 srm://srm.brazos.tamu.edu:8443/srm/v2/server?

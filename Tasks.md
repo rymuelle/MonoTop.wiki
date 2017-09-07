@@ -1,7 +1,9 @@
 ## To Do:
 
 * Produce official sample.
-    email sen to Youngdo (Sept 5)
+    email sent to Youngdo (Sept 5)
+    producing had LHE files, email about lep (Sept 6)
+
 
 * start ttbar validation study
 

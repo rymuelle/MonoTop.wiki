@@ -8,8 +8,19 @@
     /home/radar33/MonoTop_Sample_Production/MG5_aMC_v2_6_0/monoTop_0+1j_had
 
 
-* start ttbar validation study
+* Start ttbar validation study
+    clarify slides on this
 
+* Set up MC&I meeting
+* Put old Pheno code on github:
+    emailed Andres Florez
+
+* Check out MLM instruction from Misha
+
+* Present options of Top Tagger
+    BEST
+    SUSY
+    τ2/τ3, jet mass, btag
 
 ## Done:
 
@@ -17,3 +28,6 @@
 
 * Get Suichi cards
     Upload cards and model to [repo](https://github.com/rymuelle/MonoTop_production) (sept 4)
+
+* Instructions for Delphes on Github
+
